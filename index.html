@@ -1,69 +1,38 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#101a22">
-  <title>NT Messenger</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17232d"><title>NT</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main id="authView" class="auth-wrap">
-    <section class="auth-card">
-      <div class="brand-mark">NT</div>
-      <h1>NT Messenger</h1>
-      <p class="muted">ارتباط ساده، سریع و خصوصی</p>
-      <div class="tabs">
-        <button id="loginTab" class="tab active">ورود</button>
-        <button id="registerTab" class="tab">ساخت حساب</button>
-      </div>
-      <form id="authForm">
-        <label>نام کاربری</label>
-        <input id="username" autocomplete="username" minlength="3" maxlength="24" required placeholder="مثلاً taha_123">
-        <label>رمز عبور</label>
-        <input id="password" type="password" autocomplete="current-password" minlength="8" required placeholder="حداقل ۸ نویسه">
-        <button class="primary full" id="authSubmit">ورود به NT</button>
-        <p id="authError" class="error"></p>
-      </form>
-    </section>
-  </main>
-
-  <main id="appView" class="app hidden">
-    <aside class="sidebar">
-      <header class="side-head">
-        <div class="brand-inline"><span class="brand-small">NT</span><strong>پیام‌رسان NT</strong></div>
-        <button id="themeBtn" class="icon-btn" title="تغییر پوسته">◐</button>
-      </header>
-      <div class="profile-strip">
-        <div class="avatar" id="myAvatar">N</div>
-        <div class="profile-meta"><strong id="myName">کاربر</strong><small>آنلاین</small></div>
-        <button id="logoutBtn" class="text-btn">خروج</button>
-      </div>
-      <div class="search-wrap"><input id="searchUser" placeholder="نام کاربری برای شروع گفتگو..."><button id="searchBtn">+</button></div>
-      <p id="searchInfo" class="hint">برای شروع، نام کاربری مخاطب را جست‌وجو کنید.</p>
-      <div class="section-title">گفتگوها</div>
-      <div id="chatList" class="chat-list"></div>
-    </aside>
-    <section class="conversation">
-      <div id="emptyState" class="empty-state">
-        <div class="empty-logo">NT</div>
-        <h2>به NT Messenger خوش آمدید</h2>
-        <p>یک گفتگو انتخاب کنید یا نام کاربری مخاطب را جست‌وجو کنید.</p>
-      </div>
-      <div id="chatPanel" class="chat-panel hidden">
-        <header class="chat-head">
-          <div class="avatar" id="peerAvatar">?</div>
-          <div><strong id="peerName">گفتگو</strong><small class="muted">گفتگوی خصوصی</small></div>
-        </header>
-        <div id="messages" class="messages"></div>
-        <form id="messageForm" class="composer">
-          <input id="messageInput" maxlength="4000" placeholder="پیام خود را بنویسید..." autocomplete="off">
-          <button class="send-btn" aria-label="ارسال">➤</button>
-        </form>
-      </div>
-    </section>
-  </main>
-  <script src="config.js"></script>
-  <script src="app.js"></script>
-</body>
-</html>
+<main id="authView" class="auth-wrap">
+ <section class="auth-card">
+  <div class="brand-mark">NT</div><h1>NT</h1><p class="muted">ارتباط ساده، سریع و خصوصی</p>
+  <div class="tabs"><button id="loginTab" class="tab active">ورود</button><button id="registerTab" class="tab">ساخت حساب</button></div>
+  <form id="authForm">
+   <label for="username">نام کاربری</label><input id="username" autocomplete="username" minlength="3" maxlength="24" required placeholder="نام کاربری">
+   <label for="password">رمز عبور</label><input id="password" type="password" autocomplete="current-password" minlength="8" required placeholder="حداقل ۸ نویسه">
+   <button class="primary full" id="authSubmit">ورود به NT</button><p id="authError" class="error"></p>
+  </form>
+ </section>
+</main>
+<main id="appView" class="app hidden">
+ <aside class="sidebar">
+  <header class="side-head"><div class="brand-inline"><span class="brand-small">NT</span><strong>NT</strong></div><button id="themeBtn" class="icon-btn" title="تغییر پوسته">◐</button></header>
+  <div class="profile-strip"><div class="avatar" id="myAvatar">N</div><div class="profile-meta"><strong id="myName">کاربر</strong><small>آنلاین</small></div><button id="logoutBtn" class="text-btn">خروج</button></div>
+  <div class="search-wrap"><input id="searchUser" placeholder="جست‌وجوی نام کاربری..."><button id="searchBtn" aria-label="جست‌وجو">+</button></div>
+  <p id="searchInfo" class="hint">برای شروع گفتگو، نام کاربری مخاطب را جست‌وجو کنید.</p>
+  <div class="section-title">گفتگوها</div><div id="chatList" class="chat-list"></div>
+ </aside>
+ <section class="conversation">
+  <div id="emptyState" class="empty-state"><div class="empty-logo">NT</div><h2>به NT خوش آمدید</h2><p>یک گفتگو انتخاب کنید یا نام کاربری مخاطب را جست‌وجو کنید.</p></div>
+  <div id="chatPanel" class="chat-panel hidden">
+   <header class="chat-head"><div class="avatar" id="peerAvatar">?</div><div><strong id="peerName">گفتگو</strong><small>گفتگوی خصوصی</small></div></header>
+   <div id="messages" class="messages"></div>
+   <form id="messageForm" class="composer"><input id="messageInput" maxlength="4000" placeholder="پیام خود را بنویسید..." autocomplete="off"><button class="send-btn" aria-label="ارسال">➤</button></form>
+  </div>
+ </section>
+</main>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
